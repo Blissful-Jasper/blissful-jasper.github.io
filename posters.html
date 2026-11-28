@@ -1,0 +1,31 @@
+---
+layout: page
+title: Posters
+subtitle: Conference posters and presentations. Click a poster to open the full PDF.
+permalink: /posters.html
+---
+
+{% assign posters = site.data.posters | sort: 'date' | reverse %}
+{% if posters.size > 0 %}
+<div class="poster-grid">
+  {% for poster in posters %}
+  {%- if poster.pdf -%}{%- assign target = poster.pdf | relative_url -%}{%- else -%}{%- assign target = poster.image | relative_url -%}{%- endif -%}
+  <article class="poster-card">
+    <a class="poster-thumb" href="{{ target }}" target="_blank" rel="noopener">
+      <img src="{{ poster.image | relative_url }}" alt="Poster: {{ poster.title | escape }}" loading="lazy">
+    </a>
+    <div class="poster-body">
+      <h3>{{ poster.title }}</h3>
+      <p>{{ poster.event }}{% if poster.location %} · {{ poster.location }}{% endif %}{% if poster.date %} · {{ poster.date | date: "%b %Y" }}{% endif %}</p>
+      {% if poster.summary %}<p>{{ poster.summary }}</p>{% endif %}
+      <div class="paper-links">
+        {% if poster.pdf %}<a href="{{ poster.pdf | relative_url }}" target="_blank" rel="noopener">PDF</a>{% endif %}
+        {% if poster.link %}<a href="{{ poster.link }}" target="_blank" rel="noopener">Abstract</a>{% endif %}
+      </div>
+    </div>
+  </article>
+  {% endfor %}
+</div>
+{% else %}
+<div class="empty-state">Posters are on their way. Check back soon.</div>
+{% endif %}

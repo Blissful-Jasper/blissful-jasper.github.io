@@ -1,37 +1,116 @@
 # =============================================================================
 # Publications
+# Sources: ORCID 0009-0001-5197-4804, OpenAlex, publisher pages (checked 2026-11-28).
+# Fields:
+#   type:          article | preprint | conference
+#   first_author:  true when Xianpu Ji is first author (adds the blue accent bar)
+#   summary:       short English summary;  summary_zh: one-line Chinese summary
+#   links:         any list of {label, url}; relative urls are fine
 # =============================================================================
+
+- year: 2026
+  papers:
+    - title: Response of convectively coupled Kelvin waves under warming scenarios in a global storm-resolving model
+      authors: Ji, X., Segura, H., Ortega, S., Feng, T.
+      journal: Submitted manuscript (preprint on ESS Open Archive); presented at EGU General Assembly 2026
+      type: preprint
+      first_author: true
+      category: waves
+      summary: >-
+        Uses a global storm-resolving model to compare how convectively coupled Kelvin waves (CCKWs) respond to
+        surface warming versus quadrupled CO₂ with fixed sea surface temperatures. CCKWs strengthen much more under
+        surface warming: they propagate eastward faster and drive larger precipitation variability. Stronger
+        surface latent heat flux, more vertical energy import and a deeper troposphere explain the
+        intensification and speed-up.
+      summary_zh: "利用全球风暴解析模式比较海表增暖与 CO₂ 四倍增加（固定海温）两种情景下对流耦合 Kelvin 波的响应：海表增暖下波动增强更明显、东传加快、降水变率增大。"
+      links:
+        - label: Preprint
+          url: https://doi.org/10.22541/essoar.15008109/v1
+        - label: EGU26 abstract
+          url: https://doi.org/10.5194/egusphere-egu26-3016
+        - label: Data & code
+          url: https://doi.org/10.5281/zenodo.20638930
+
+    - title: Moisture Characteristics Distinguishing Transformed From Non-Transformed Mixed Rossby-Gravity Waves Over the Western North Pacific
+      authors: Li, J., Feng, T., Ji, X., Pan, X.
+      journal: Journal of Geophysical Research — Atmospheres
+      volume: "131(15), e2025JD046056"
+      type: article
+      category: waves
+      summary: >-
+        Using ERA5 with a theory-based identification algorithm and K-means clustering, mixed Rossby-gravity (MRG)
+        wave events over the western North Pacific are split into those that turn into tropical-depression (TD)
+        type disturbances and those that do not. Transforming waves carry stronger, more northward-displaced
+        moisture anomalies and embedded convection, helped by a moister and more strongly ascending background
+        state, which points to moisture as a key control on the MRG-to-TD transition.
+      summary_zh: "基于 ERA5 将西北太平洋 MRG 波分为转变为 TD 型扰动与未转变两类，发现转变型具有更强且偏北的水汽异常与对流，背景水汽更充沛、上升运动更强。"
+      links:
+        - label: DOI
+          url: https://doi.org/10.1029/2025JD046056
 
 - year: 2025
   papers:
     - title: Evaluation of convectively coupled Kelvin waves in CMIP6 coupled climate models
       authors: Ji, X., Feng, T., Huang, P., Cheng, X., Qin, J., Yang, B.
       journal: Atmospheric Research
-      journal_short: Atmos. Res.
-      doi: https://doi.org/10.1016/j.atmosres.2025.108214
-      pdf: /publications/Ji 等 - 2025 - Evaluation of convectively coupled Kelvin waves in CMIP6 coupled climate models.pdf
-      status: published
+      volume: "325, 108214"
+      type: article
+      first_author: true
       category: waves
-      abstract: "本研究系统评估了CMIP6气候模式对对流耦合赤道波的模拟能力，重点分析了这些波动对热带降水变率的影响。"
-      
+      summary: >-
+        A quantitative assessment of CCKWs over the tropical oceans in 20 CMIP6 coupled models, checked against
+        GPCP precipitation using filtered-rainfall variance and wavenumber–frequency spectra. "Good" models
+        capture the spectral power, spatial pattern and seasonal cycle, while "poor" models underestimate CCKW
+        activity and miss the seasonal shift between hemispheres. Biases track the background rainfall of the
+        North Pacific ITCZ, and skill rises with the convective precipitation fraction, pointing to convective
+        parameterization.
+      summary_zh: "基于 GPCP 观测定量评估 20 个 CMIP6 耦合模式对热带海洋对流耦合 Kelvin 波的模拟能力；偏差与北太平洋 ITCZ 背景降水相关，模拟技巧与对流降水占比正相关。"
+      links:
+        - label: DOI
+          url: https://doi.org/10.1016/j.atmosres.2025.108214
+        - label: PDF
+          url: /publications/Ji 等 - 2025 - Evaluation of convectively coupled Kelvin waves in CMIP6 coupled climate models.pdf
+
 - year: 2024
   papers:
     - title: Oceanic Precipitation Nowcasting Using a UNet-Based Residual and Attention Network and Real-Time Himawari-8 Images
-      authors: Ji, X., Song X, Guo A, Liu K, Cao H, Feng T.
+      authors: Ji, X., Song, X., Guo, A., Liu, K., Cao, H., Feng, T.
       journal: Remote Sensing
-      journal_short: Remote Sens.
-      doi: https://doi.org/10.3390/rs16162871
-      pdf: /publications/Ji 等 - 2024 - Oceanic Precipitation Nowcasting Using a UNet-Base.pdf
-      status: published
+      volume: "16(16), 2871"
+      type: article
+      first_author: true
       category: ai
-      abstract: "基于UNet架构的残差注意力网络，利用实时Himawari-8卫星图像进行海洋降水临近预报的深度学习方法研究。"
-      
+      summary: >-
+        Builds RA-UNet, a UNet with residual blocks and an attention mechanism, to nowcast oceanic rain rates up
+        to 90 minutes ahead from real-time Himawari-8 imagery, for open-ocean areas without radar coverage.
+        RA-UNet beats a standard UNet and an attention UNet on critical success index and probability of
+        detection with fewer false alarms, and better captures monsoon rainfall and intense rain in a tropical
+        cyclone.
+      summary_zh: "构建融合残差结构与注意力机制的 RA-UNet，利用 Himawari-8 实时卫星图像对远海降水做 90 分钟临近预报，各项评分优于传统 UNet。"
+      links:
+        - label: DOI
+          url: https://doi.org/10.3390/rs16162871
+        - label: PDF
+          url: /publications/Ji 等 - 2024 - Oceanic Precipitation Nowcasting Using a UNet-Base.pdf
+
     - title: Regionalization of Precipitation and Associated Atmospheric Background Environmental Characteristics Over the Tropical Oceans
-      authors: Ji, X., Sha Y, Feng T, Li J.
+      title_zh: 热带海洋的降水区域划分及相关大气背景环境特征
+      authors: Ji, X., Sha, Y., Feng, T., Li, J.
       journal: Journal of Xiamen University (Natural Science)
-      journal_short: J. Xiamen Univ. (Nat. Sci.)
-      doi: https://doi.org/10.6043/j.issn.0438-0479.202310026
-      pdf: /publications/Paper-2-Regionalization of precipitation and associated atmospheric background environmental characteristics over the tropical oceans.pdf
-      status: published
+      volume: "63(3)"
+      type: article
+      first_author: true
       category: precipitation
-      abstract: "针对热带海洋降水的区域化特征及其相关的大气背景环境特征进行深入分析和研究。"
+      summary: >-
+        Clusters 1998–2013 TRMM precipitation-feature data into five typical rainfall regimes over the tropical
+        oceans and links them to the large-scale environment through moist static energy and CAPE. Heavy-rain
+        regimes such as the western Pacific warm pool sit under strong ascent and ample moisture; regimes off
+        the subtropical west coasts of continents stay weak under subsidence and dry air. Elsewhere, moisture
+        and stability decide: a moister, less stable lower-to-middle troposphere favours deeper rain systems.
+        (In Chinese with English abstract.)
+      summary_zh: "利用 TRMM 降水特征数据聚类出 5 类热带海洋降水型，并通过湿静能与 CAPE 揭示大尺度动力、热力背景对降水类型的关键影响。"
+      links:
+        - label: DOI
+          url: https://doi.org/10.6043/j.issn.0438-0479.202310026
+        - label: PDF
+          url: /publications/Paper-2-Regionalization of precipitation and associated atmospheric background environmental characteristics over the tropical oceans.pdf

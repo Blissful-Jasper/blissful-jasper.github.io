@@ -1,0 +1,22 @@
+# =============================================================================
+# Posters
+# For each poster, drop the files in /assets/posters/ and add an entry below.
+#   title:    poster title
+#   event:    conference or workshop name
+#   location: city, country
+#   date:     YYYY-MM-DD
+#   image:    preview image (JPG/PNG, roughly 3:4 portrait works best)
+#   pdf:      full poster PDF (optional)
+#   link:     abstract or session page (optional)
+#   summary:  one or two sentences (optional)
+#
+# Example:
+# - title: Response of convectively coupled Kelvin waves under warming scenarios in a global storm-resolving model
+#   event: EGU General Assembly 2026
+#   location: Vienna, Austria
+#   date: 2026-05-01
+#   image: /assets/posters/egu2026-cckw.jpg
+#   pdf: /assets/posters/egu2026-cckw.pdf
+#   link: https://doi.org/10.5194/egusphere-egu26-3016
+# =============================================================================
+[]

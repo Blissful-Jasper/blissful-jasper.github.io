@@ -8,7 +8,8 @@
   }
 
   var root = document.documentElement;
-  var storedTheme = localStorage.getItem("theme");
+  var storedTheme = null;
+  try { storedTheme = localStorage.getItem("theme"); } catch (e) {}
   if (storedTheme) {
     root.setAttribute("data-theme", storedTheme);
   }
@@ -25,10 +26,21 @@
   var themeToggle = document.querySelector("[data-theme-toggle]");
   if (themeToggle) {
     themeToggle.addEventListener("click", function () {
-      var next = root.getAttribute("data-theme") === "dark" ? "light" : "dark";
+      var current = root.getAttribute("data-theme") ||
+        (window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+      var next = current === "dark" ? "light" : "dark";
       root.setAttribute("data-theme", next);
-      localStorage.setItem("theme", next);
+      try { localStorage.setItem("theme", next); } catch (e) {}
     });
+  }
+
+  var toTop = document.querySelector(".to-top");
+  if (toTop) {
+    var onScroll = function () {
+      toTop.classList.toggle("is-visible", window.scrollY > 400);
+    };
+    window.addEventListener("scroll", onScroll, { passive: true });
+    onScroll();
   }
 
   var search = document.querySelector("[data-post-search]");
