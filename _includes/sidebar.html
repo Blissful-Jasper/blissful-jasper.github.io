@@ -1,18 +1,27 @@
-<aside class="profile-sidebar" aria-label="Profile">
-  <div class="profile-card">
-    <img class="profile-photo" src="{{ '/assets/profile.jpg' | relative_url }}" alt="Xianpu Ji">
-    <h2>Xianpu Ji</h2>
-    <p class="profile-title">{{ site.author.title }}</p>
-    <p class="profile-affiliation">{{ site.author.affiliation }}</p>
-    <p class="profile-bio">
-      Tropical atmospheric dynamics, convectively coupled equatorial waves,
-      precipitation variability, and data-driven meteorology.
-    </p>
-    <div class="profile-links">
-      <a href="mailto:{{ site.author.email }}">Email</a>
-      <a href="https://github.com/Blissful-Jasper" target="_blank" rel="noopener">GitHub</a>
-      <a href="https://orcid.org/0009-0001-5197-4804" target="_blank" rel="noopener">ORCID</a>
-      <a href="{{ '/assets/CV.pdf' | relative_url }}" target="_blank" rel="noopener">CV PDF</a>
+<aside class="sidebar" aria-label="Profile">
+  <div class="sidebar-inner">
+    <a class="sidebar-photo-link" href="{{ '/' | relative_url }}">
+      <img class="sidebar-photo" src="{{ '/assets/images/profile-400.jpg' | relative_url }}" alt="Portrait of Xianpu Ji" width="200" height="200">
+    </a>
+    <a class="sidebar-name" href="{{ '/' | relative_url }}">
+      Xianpu Ji
+      <span lang="zh-CN">纪献普</span>
+    </a>
+    <p class="sidebar-role">{{ site.author.title }}<br>{{ site.author.affiliation }}</p>
+
+    <nav class="sidebar-nav" aria-label="Profile shortcuts">
+      <a href="{{ '/' | relative_url }}">About Me</a>
+      <a href="{{ '/research.html' | relative_url }}">My Research</a>
+      <a href="{{ '/publications.html' | relative_url }}">Publications</a>
+      <a href="{{ '/posters.html' | relative_url }}">Posters</a>
+    </nav>
+
+    <div class="sidebar-icons">
+      <a href="mailto:{{ site.author.email }}" title="Email">{% include icons.html name="email" %}<span class="sr-only">Email</span></a>
+      {% if site.author.scholar and site.author.scholar != "" %}<a href="{{ site.author.scholar }}" target="_blank" rel="noopener" title="Google Scholar">{% include icons.html name="scholar" %}<span class="sr-only">Google Scholar</span></a>{% endif %}
+      <a href="https://orcid.org/{{ site.author.orcid }}" target="_blank" rel="noopener" title="ORCID">{% include icons.html name="orcid" %}<span class="sr-only">ORCID</span></a>
+      <a href="https://github.com/Blissful-Jasper" target="_blank" rel="noopener" title="GitHub">{% include icons.html name="github" %}<span class="sr-only">GitHub</span></a>
+      <a href="{{ '/assets/CV.pdf' | relative_url }}" target="_blank" rel="noopener" title="CV (PDF)">{% include icons.html name="cv" %}<span class="sr-only">CV PDF</span></a>
     </div>
   </div>
 </aside>

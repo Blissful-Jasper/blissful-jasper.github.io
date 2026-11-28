@@ -1,15 +1,3 @@
 <footer class="site-footer">
-  <div class="footer-shell">
-    <div>
-      <strong>{{ site.title }}</strong>
-      <p>{{ site.description | strip_html | strip_newlines | truncate: 150 }}</p>
-    </div>
-    <div class="footer-links">
-      <a href="{{ '/feed.xml' | relative_url }}">RSS</a>
-      {% if site.author.email %}
-      <a href="mailto:{{ site.author.email }}">Email</a>
-      {% endif %}
-      <a href="https://github.com/Blissful-Jasper" target="_blank" rel="noopener">GitHub</a>
-    </div>
-  </div>
+  <p>&copy; {{ 'now' | date: '%Y' }} {{ site.title }} &middot; Hohai University &middot; <a href="{{ '/feed.xml' | relative_url }}">RSS</a></p>
 </footer>

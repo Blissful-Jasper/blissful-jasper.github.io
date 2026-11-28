@@ -25,11 +25,7 @@ permalink: /cv.html
   <div class="publication-list">
     {% for year_group in site.data.publications %}
       {% for paper in year_group.papers %}
-      <article class="publication-card">
-        <p class="paper-title">{{ paper.title }}</p>
-        <p>{{ paper.authors }}</p>
-        <p><em>{{ paper.journal }}</em>, {{ year_group.year }}</p>
-      </article>
+        {% include publication.html paper=paper year=year_group.year summary=false %}
       {% endfor %}
     {% endfor %}
   </div>

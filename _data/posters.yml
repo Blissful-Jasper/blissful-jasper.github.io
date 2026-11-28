@@ -1,0 +1,63 @@
+# =============================================================================
+# Posters
+# For each poster, drop the files in /assets/posters/ and add an entry below.
+#   title:    poster title
+#   event:    conference or workshop name
+#   location: city, country
+#   date:     YYYY-MM-DD
+#   image:    preview image (JPG/PNG, A-series portrait works best)
+#   pdf:      full poster PDF (optional)
+#   link:     abstract, session or paper page (optional); link_label sets its text (default "Abstract")
+#   event_url: conference website (optional); when: free-text date shown instead of `date`
+#   summary:  one or two sentences (optional)
+#
+# Example:
+# - title: Response of convectively coupled Kelvin waves under warming scenarios in a global storm-resolving model
+#   event: EGU General Assembly 2026
+#   location: Vienna, Austria
+#   date: 2026-05-01
+#   image: /assets/posters/egu2026-cckw.jpg
+#   pdf: /assets/posters/egu2026-cckw.pdf
+#   link: https://doi.org/10.5194/egusphere-egu26-3016
+# =============================================================================
+- title: Response of convectively coupled Kelvin waves under warming scenarios in a global storm-resolving model
+  authors: Ji, X., Segura Cajachagua, H. M., Ortega Arango, S., Feng, T.
+  event: km-Scale Global Modelling Summit 2026
+  event_url: https://km-scale-summit-26.org/
+  location: Hamburg, Germany
+  date: 2026-07-20
+  image: /assets/posters/2026-km-scale-cckw.jpg
+  pdf: /assets/posters/2026-km-scale-cckw.pdf
+  link: https://doi.org/10.22541/essoar.15008109/v1
+  link_label: Preprint
+  summary: >-
+    ICON storm-resolving experiments (~10 km, no cumulus scheme) show CCKWs strengthen under +4 K SST warming but
+    barely change under 4×CO₂: higher static stability makes them faster, while a stronger WISHE surface-flux
+    feedback and convection–circulation coupling make them stronger.
+
+- title: Response of convectively coupled Kelvin waves under warming scenarios in a global storm-resolving model
+  authors: Ji, X., Segura Cajachagua, H. M., Ortega Arango, S., Feng, T.
+  event: EGU General Assembly 2026
+  event_url: https://www.egu26.eu/
+  location: Vienna, Austria
+  when: "2026"
+  image: /assets/posters/2026-egu-cckw.jpg
+  pdf: /assets/posters/2026-egu-cckw.pdf
+  link: https://doi.org/10.5194/egusphere-egu26-3016
+  summary: >-
+    ICON storm-resolving warming experiments: Kelvin-band rainfall power rises
+    markedly under +4 K SST but hardly changes under 4×CO₂, with a taller, more stable troposphere, stronger
+    latent heat flux and tighter convective coupling behind the response.
+
+- title: Potential vorticity budget during the transition from mixed Rossby-gravity waves to tropical-depression-type disturbances in a convection-permitting simulation
+  authors: Ji, X., Feng, T.
+  event: Conference poster
+  image: /assets/posters/mrg-td-pv-budget.jpg
+  pdf: /assets/posters/mrg-td-pv-budget.pdf
+  link: https://doi.org/10.1007/s11430-025-2089-2
+  link_label: Paper
+  summary: >-
+    WRF simulations at 12 km and 4 km of a June 2004 event over the western North Pacific, diagnosed through
+    the potential vorticity budget, show that latent heat release drives the rapid PV growth that turns an MRG
+    wave into a TD-type disturbance. Sensitivity runs show both the background flow shear and latent heating
+    are needed for the transition.

@@ -2,14 +2,18 @@
 <html lang="{{ page.lang | default: site.lang | default: 'zh-CN' }}">
   {%- include head.html -%}
   <body>
-    {%- include header.html -%}
-    <div class="site-frame">
+    <a class="skip-link" href="#main-content">Skip to content</a>
+    <div class="site-shell">
       {%- include sidebar.html -%}
-      <main class="site-main" id="main-content">
-        {{ content }}
-      </main>
+      <div class="main-column">
+        {%- include header.html -%}
+        <main class="site-main" id="main-content">
+          {{ content }}
+        </main>
+        {%- include footer.html -%}
+      </div>
     </div>
-    {%- include footer.html -%}
-    <script src="{{ '/assets/site.js?v=20260613-academic2' | relative_url }}"></script>
+    <a class="to-top" href="#" aria-label="Back to top">Top &uarr;</a>
+    <script src="{{ '/assets/site.js?v=20261128-ocean' | relative_url }}"></script>
   </body>
 </html>
