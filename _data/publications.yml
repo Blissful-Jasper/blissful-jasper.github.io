@@ -63,6 +63,8 @@
         nonlinear effects push it northwest off the equator. Diabatic heating is the key to the MRG-to-TD
         transition.
       summary_zh: "利用对流可分辨模拟诊断西北太平洋 MRG 波向 TD 型扰动转变过程中的位涡收支，指出凝结潜热释放是位涡增长与扰动增强、实现 MRG-TD 转变的关键。"
+      figure: /assets/images/mrg-td-pv-schematic.png
+      figure_alt: "Schematic of the westward MRG-to-TD transition over the western North Pacific: local low-level PV generation in the MRG stage, PV growth as convection nears the vortex centre, and stronger PV generation once convection and vortex align, with nonlinear northwestward propagation"
       links:
         - label: DOI
           url: https://doi.org/10.1007/s11430-025-2089-2
