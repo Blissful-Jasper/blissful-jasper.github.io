@@ -5,7 +5,8 @@ subtitle: Conference posters and presentations. Click a poster to open the full 
 permalink: /posters.html
 ---
 
-{% assign posters = site.data.posters | sort: 'date' | reverse %}
+{% comment %}Posters show in the order listed in _data/posters.yml (newest first).{% endcomment %}
+{% assign posters = site.data.posters %}
 {% if posters.size > 0 %}
 <div class="poster-grid">
   {% for poster in posters %}
@@ -21,7 +22,7 @@ permalink: /posters.html
       {% if poster.summary %}<p>{{ poster.summary }}</p>{% endif %}
       <div class="paper-links">
         {% if poster.pdf %}<a href="{{ poster.pdf | relative_url }}" target="_blank" rel="noopener">PDF</a>{% endif %}
-        {% if poster.link %}<a href="{{ poster.link }}" target="_blank" rel="noopener">Abstract</a>{% endif %}
+        {% if poster.link %}<a href="{{ poster.link }}" target="_blank" rel="noopener">{{ poster.link_label | default: "Abstract" }}</a>{% endif %}
       </div>
     </div>
   </article>
