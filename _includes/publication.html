@@ -1,12 +1,15 @@
 {%- assign paper = include.paper -%}
 <article class="publication-card{% if paper.first_author %} is-first-author{% endif %}">
-  <p class="paper-title">{{ paper.title }}{% if paper.type == 'preprint' %}<span class="paper-badge is-preprint">Under review</span>{% elsif paper.type == 'conference' %}<span class="paper-badge">Conference</span>{% endif %}</p>
+  <p class="paper-title">{{ paper.title }}{% if paper.type == 'accepted' %}<span class="paper-badge is-accepted">Accepted</span>{% elsif paper.type == 'preprint' %}<span class="paper-badge is-preprint">Under review</span>{% elsif paper.type == 'conference' %}<span class="paper-badge">Conference</span>{% endif %}</p>
   {% if paper.title_zh %}<p class="paper-venue" lang="zh-CN">{{ paper.title_zh }}</p>{% endif %}
   <p class="paper-authors">{{ paper.authors | replace: 'Ji, X.', '<strong>Ji, X.</strong>' }} ({{ include.year }})</p>
   <p class="paper-venue"><em>{{ paper.journal }}</em>{% if paper.volume %}, {{ paper.volume }}{% endif %}</p>
   {% if include.summary != false and paper.summary %}
   <p class="paper-summary">{{ paper.summary }}</p>
   {% if paper.summary_zh %}<p class="paper-summary-zh" lang="zh-CN">{{ paper.summary_zh }}</p>{% endif %}
+  {% if paper.figure %}
+  <a class="paper-figure" href="{{ paper.figure | relative_url }}" target="_blank" rel="noopener"><img src="{{ paper.figure | relative_url }}" alt="{{ paper.figure_alt | default: paper.title | escape }}" loading="lazy"></a>
+  {% endif %}
   {% endif %}
   {% if paper.links %}
   <div class="paper-links">

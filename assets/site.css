@@ -857,3 +857,14 @@ a.tag:hover { color: var(--primary); text-decoration: none; }
 }
 
 .research-figure figcaption strong { display: block; margin-bottom: 4px; color: var(--heading); }
+
+.paper-badge.is-accepted { background: #e7f6ec; color: #1d7a3e; }
+[data-theme="dark"] .paper-badge.is-accepted { background: #16301f; color: #7fd39b; }
+
+.paper-figure { display: block; margin-top: 12px; max-width: 560px; }
+.paper-figure img {
+  width: 100%;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: #fff;
+}

@@ -2,7 +2,8 @@
 # Publications
 # Sources: ORCID 0009-0001-5197-4804, OpenAlex, publisher pages (checked 2026-11-28).
 # Fields:
-#   type:          article | preprint | conference
+#   type:          article | accepted | preprint | conference
+#   figure:        optional summary figure shown under the entry (figure_alt for its description)
 #   first_author:  true when Xianpu Ji is first author (adds the blue accent bar)
 #   summary:       short English summary;  summary_zh: one-line Chinese summary
 #   links:         any list of {label, url}; relative urls are fine
@@ -10,6 +11,21 @@
 
 - year: 2026
   papers:
+    - title: Enhanced and accelerated convectively coupled Kelvin waves in CMIP6 coupled climate models
+      authors: Ji, X., Feng, T., Cheng, X.
+      journal: Journal of Geophysical Research — Atmospheres
+      type: accepted
+      first_author: true
+      category: waves
+      figure: /assets/images/cckw-warming-schematic.png
+      figure_alt: "Schematic: under SSP5-8.5 both the deep-convective and stratiform heating modes of Kelvin waves intensify and gross moist stability increases"
+      summary: >-
+        Projects how convectively coupled Kelvin waves (CCKWs) change from the historical climate to SSP5-8.5 in
+        CMIP6 coupled models. The waves become stronger and propagate faster: both the deep-convective
+        (first-mode) and stratiform (second-mode) diabatic heating that couple convection to the wave intensify,
+        while gross moist stability increases.
+      summary_zh: "基于 CMIP6 耦合模式预估 SSP5-8.5 情景下对流耦合 Kelvin 波增强并加速东传：深对流与层云两种非绝热加热模态均增强，总湿稳定度增大。"
+
     - title: Response of convectively coupled Kelvin waves under warming scenarios in a global storm-resolving model
       authors: Ji, X., Segura Cajachagua, H. M., Ortega Arango, S., Feng, T.
       journal: Submitted manuscript (preprint on ESS Open Archive); presented at EGU General Assembly 2026
@@ -130,7 +146,7 @@
       title_zh: 热带海洋的降水区域划分及相关大气背景环境特征
       authors: Ji, X., Sha, Y., Feng, T., Li, J.
       journal: Journal of Xiamen University (Natural Science)
-      volume: "63(3)"
+      volume: "63(3), 492–503"
       type: article
       first_author: true
       category: precipitation
