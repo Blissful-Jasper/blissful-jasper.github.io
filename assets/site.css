@@ -653,7 +653,7 @@ a.tag:hover { color: var(--primary); text-decoration: none; }
 
 .poster-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
   gap: 26px;
 }
 
@@ -668,11 +668,11 @@ a.tag:hover { color: var(--primary); text-decoration: none; }
 
 .poster-thumb {
   display: block;
-  aspect-ratio: 3 / 4;
+  border-bottom: 1px solid var(--border);
   background: var(--surface-muted);
 }
 
-.poster-thumb img { width: 100%; height: 100%; object-fit: cover; object-position: top; }
+.poster-thumb img, .prose .poster-thumb img { width: 100%; height: auto; margin: 0; border-radius: 0; }
 
 .poster-body { padding: 14px 16px 16px; }
 .poster-body h3 { font-size: 1rem; line-height: 1.4; }

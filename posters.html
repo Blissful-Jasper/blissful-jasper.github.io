@@ -16,7 +16,7 @@ permalink: /posters.html
     </a>
     <div class="poster-body">
       <h3>{{ poster.title }}</h3>
-      <p>{{ poster.event }}{% if poster.location %} · {{ poster.location }}{% endif %}{% if poster.date %} · {{ poster.date | date: "%b %Y" }}{% endif %}</p>
+      <p>{{ poster.event }}{% if poster.location %} · {{ poster.location }}{% endif %}{% if poster.date %} · {{ poster.date | date: "%Y" }}{% endif %}</p>
       {% if poster.summary %}<p>{{ poster.summary }}</p>{% endif %}
       <div class="paper-links">
         {% if poster.pdf %}<a href="{{ poster.pdf | relative_url }}" target="_blank" rel="noopener">PDF</a>{% endif %}

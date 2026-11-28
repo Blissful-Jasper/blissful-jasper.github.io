@@ -11,7 +11,7 @@
 - year: 2026
   papers:
     - title: Response of convectively coupled Kelvin waves under warming scenarios in a global storm-resolving model
-      authors: Ji, X., Segura, H., Ortega, S., Feng, T.
+      authors: Ji, X., Segura Cajachagua, H. M., Ortega Arango, S., Feng, T.
       journal: Submitted manuscript (preprint on ESS Open Archive); presented at EGU General Assembly 2026
       type: preprint
       first_author: true
@@ -31,6 +31,26 @@
         - label: Data & code
           url: https://doi.org/10.5281/zenodo.20638930
 
+    - title: Potential vorticity budget during the transition from mixed Rossby-gravity waves to tropical-depression-type disturbances in a convection-permitting simulation
+      authors: Ji, X., Feng, T.
+      journal: Science China Earth Sciences
+      volume: "69(12), 4465–4478"
+      type: article
+      first_author: true
+      category: waves
+      summary: >-
+        Uses a convection-permitting simulation to follow the potential vorticity (PV) budget as a westward-moving
+        mixed Rossby-gravity (MRG) wave over the western North Pacific turns into a tropical-depression (TD) type
+        disturbance. Before the transition, PV made by condensational heating is carried away by the easterlies,
+        helping the wave move west. During the transition, condensational heating drives strong PV growth that
+        intensifies the disturbance; afterwards the low-level vortex lines up with deep convection, and
+        nonlinear effects push it northwest off the equator. Diabatic heating is the key to the MRG-to-TD
+        transition.
+      summary_zh: "利用对流可分辨模拟诊断西北太平洋 MRG 波向 TD 型扰动转变过程中的位涡收支，指出凝结潜热释放是位涡增长与扰动增强、实现 MRG-TD 转变的关键。"
+      links:
+        - label: DOI
+          url: https://doi.org/10.1007/s11430-025-2089-2
+
     - title: Moisture Characteristics Distinguishing Transformed From Non-Transformed Mixed Rossby-Gravity Waves Over the Western North Pacific
       authors: Li, J., Feng, T., Ji, X., Pan, X.
       journal: Journal of Geophysical Research — Atmospheres
@@ -47,6 +67,19 @@
       links:
         - label: DOI
           url: https://doi.org/10.1029/2025JD046056
+
+    - title: "Deciphering the spatial patterns of a springtime microbial community: Structure, function, and key drivers in the Southern Yellow Sea"
+      authors: Yuan, Y., He, W., Jiang, L., Wang, L.-Q., Ji, X., Zhang, D.-F., Li, W.-J.
+      journal: Journal of Environmental Sciences
+      type: article
+      category: ocean
+      summary: >-
+        Maps how the structure and function of the springtime marine microbial community vary across the
+        Southern Yellow Sea, and identifies the environmental factors that drive these spatial patterns.
+      summary_zh: "揭示南黄海春季微生物群落结构与功能的空间分布格局及其关键环境驱动因子。"
+      links:
+        - label: DOI
+          url: https://doi.org/10.1016/j.jes.2026.06.010
 
 - year: 2025
   papers:
