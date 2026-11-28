@@ -8,7 +8,7 @@
 #   image:    preview image (JPG/PNG, A-series portrait works best)
 #   pdf:      full poster PDF (optional)
 #   link:     abstract, session or paper page (optional); link_label sets its text (default "Abstract")
-#   event_url, also, also_url: optional conference link / second venue
+#   event_url: conference website (optional); when: free-text date shown instead of `date`
 #   summary:  one or two sentences (optional)
 #
 # Example:
@@ -26,15 +26,28 @@
   event_url: https://km-scale-summit-26.org/
   location: Hamburg, Germany
   date: 2026-07-20
-  also: EGU General Assembly 2026
-  also_url: https://www.egu26.eu/
   image: /assets/posters/2026-km-scale-cckw.jpg
   pdf: /assets/posters/2026-km-scale-cckw.pdf
-  link: https://doi.org/10.5194/egusphere-egu26-3016
+  link: https://doi.org/10.22541/essoar.15008109/v1
+  link_label: Preprint
   summary: >-
     ICON storm-resolving experiments (~10 km, no cumulus scheme) show CCKWs strengthen under +4 K SST warming but
     barely change under 4×CO₂: higher static stability makes them faster, while a stronger WISHE surface-flux
     feedback and convection–circulation coupling make them stronger.
+
+- title: Response of convectively coupled Kelvin waves under warming scenarios in a global storm-resolving model
+  authors: Ji, X., Segura Cajachagua, H. M., Ortega Arango, S., Feng, T.
+  event: EGU General Assembly 2026
+  event_url: https://www.egu26.eu/
+  location: Vienna, Austria
+  when: "2026"
+  image: /assets/posters/2026-egu-cckw.jpg
+  pdf: /assets/posters/2026-egu-cckw.pdf
+  link: https://doi.org/10.5194/egusphere-egu26-3016
+  summary: >-
+    ICON storm-resolving warming experiments: Kelvin-band rainfall power rises
+    markedly under +4 K SST but hardly changes under 4×CO₂, with a taller, more stable troposphere, stronger
+    latent heat flux and tighter convective coupling behind the response.
 
 - title: Potential vorticity budget during the transition from mixed Rossby-gravity waves to tropical-depression-type disturbances in a convection-permitting simulation
   authors: Ji, X., Feng, T.
