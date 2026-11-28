@@ -835,3 +835,25 @@ a.tag:hover { color: var(--primary); text-decoration: none; }
   .news-list li,
   .archive-list li { grid-template-columns: 1fr; gap: 0; }
 }
+
+/* ------------------------------------------------------- Research figure ---- */
+
+.research-figure { margin: 0 0 36px; }
+
+.research-figure img,
+.prose .research-figure img {
+  width: 100%;
+  margin: 0;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: #fff;
+}
+
+.research-figure figcaption {
+  margin-top: 12px;
+  color: var(--muted);
+  font-size: 0.93rem;
+  line-height: 1.6;
+}
+
+.research-figure figcaption strong { display: block; margin-bottom: 4px; color: var(--heading); }
