@@ -113,10 +113,15 @@ button, input, select { font: inherit; }
 
 /* ---------------------------------------------------------------- Shell ---- */
 
-.site-shell { min-height: 100vh; }
+.site-shell {
+  display: flex;
+  align-items: stretch;
+  min-height: 100vh;
+}
 
 .main-column {
-  margin-left: var(--sidebar);
+  flex: 1 1 auto;
+  min-width: 0;
   min-height: 100vh;
   display: flex;
   flex-direction: column;
@@ -125,21 +130,25 @@ button, input, select { font: inherit; }
 /* -------------------------------------------------------------- Sidebar ---- */
 
 .sidebar {
-  position: fixed;
-  inset: 0 auto 0 0;
+  /* The column always runs the full height of the page; the photo panel inside stays in view while scrolling. */
+  position: relative;
+  flex: 0 0 var(--sidebar);
   width: var(--sidebar);
   z-index: 10;
   color: #fff;
   text-align: center;
+  background: linear-gradient(180deg, #2b3f63 0%, #1a2c48 100%);
+}
+
+.sidebar-inner {
+  position: sticky;
+  top: 0;
+  height: 100vh;
+  overflow-y: auto;
   background:
     linear-gradient(180deg, rgba(10, 32, 64, 0.55) 0%, rgba(10, 32, 64, 0.25) 45%, rgba(10, 24, 48, 0.7) 100%),
     url("images/sidebar-ocean.jpg") center / cover no-repeat,
     #23406a;
-  overflow-y: auto;
-}
-
-.sidebar-inner {
-  min-height: 100%;
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -788,20 +797,19 @@ a.tag:hover { color: var(--primary); text-decoration: none; }
 @media (max-width: 820px) {
   body { font-size: 16px; }
 
+  .site-shell { display: block; }
+
   .sidebar {
-    position: relative;
     width: auto;
-    inset: auto;
-    overflow: visible;
   }
 
-  .sidebar-inner { padding: 32px 16px 28px; }
+  .sidebar-inner { position: static; height: auto; padding: 32px 16px 28px; }
   .sidebar-photo { width: 110px; height: 110px; }
   .sidebar-name { margin-top: 14px; font-size: 1.5rem; }
   .sidebar-role { margin: 8px 0 16px; }
   .sidebar-nav { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px 18px; margin-bottom: 18px; }
 
-  .main-column { margin-left: 0; min-height: 0; }
+  .main-column { min-height: 0; }
 
   .topnav { padding: 0 16px; position: relative; }
   .nav-toggle { display: block; }
