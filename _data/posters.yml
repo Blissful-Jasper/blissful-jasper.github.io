@@ -8,6 +8,7 @@
 #   image:    preview image (JPG/PNG, A-series portrait works best)
 #   pdf:      full poster PDF (optional)
 #   link:     abstract or session page (optional)
+#   event_url, also, also_url: optional conference link / second venue
 #   summary:  one or two sentences (optional)
 #
 # Example:
@@ -21,10 +22,15 @@
 # =============================================================================
 - title: Response of convectively coupled Kelvin waves under warming scenarios in a global storm-resolving model
   authors: Ji, X., Segura Cajachagua, H. M., Ortega Arango, S., Feng, T.
-  event: Conference poster
-  date: 2026-07-01
+  event: km-Scale Global Modelling Summit 2026
+  event_url: https://km-scale-summit-26.org/
+  location: Hamburg, Germany
+  date: 2026-07-20
+  also: EGU General Assembly 2026
+  also_url: https://www.egu26.eu/
   image: /assets/posters/2026-km-scale-cckw.jpg
   pdf: /assets/posters/2026-km-scale-cckw.pdf
+  link: https://doi.org/10.5194/egusphere-egu26-3016
   summary: >-
     ICON storm-resolving experiments (~10 km, no cumulus scheme) show CCKWs strengthen under +4 K SST warming but
     barely change under 4×CO₂: higher static stability makes them faster, while a stronger WISHE surface-flux
