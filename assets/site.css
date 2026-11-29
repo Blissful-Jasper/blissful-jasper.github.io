@@ -608,11 +608,23 @@ a.tag:hover { color: var(--primary); text-decoration: none; }
 
 .publication-card {
   position: relative;
-  padding: 4px 0 4px 18px;
-  border-left: 3px solid var(--border);
+  padding: 4px 0 4px 21px;
 }
 
-.publication-card.is-first-author { border-left-color: var(--primary); }
+/* The accent bar covers only the citation block (title → journal), not the summary, figure or links. */
+.paper-head { position: relative; }
+.paper-head::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: -21px;
+  width: 3px;
+  border-radius: 2px;
+  background: var(--border);
+}
+
+.publication-card.is-first-author .paper-head::before { background: var(--primary); }
 
 .publication-card p { margin: 0; }
 
@@ -870,6 +882,7 @@ a.tag:hover { color: var(--primary); text-decoration: none; }
 [data-theme="dark"] .paper-badge.is-accepted { background: #16301f; color: #7fd39b; }
 
 .paper-figure { display: block; margin-top: 12px; max-width: 560px; }
+.paper-figure-caption { max-width: 560px; margin-top: 6px !important; color: var(--muted); font-size: 0.82rem; line-height: 1.5; }
 .paper-figure img {
   width: 100%;
   border: 1px solid var(--border);

@@ -116,6 +116,9 @@
         North Pacific ITCZ, and skill rises with the convective precipitation fraction, pointing to convective
         parameterization.
       summary_zh: "基于 GPCP 观测定量评估 20 个 CMIP6 耦合模式对热带海洋对流耦合 Kelvin 波的模拟能力；偏差与北太平洋 ITCZ 背景降水相关，模拟技巧与对流降水占比正相关。"
+      figure: /assets/images/cmip6-cckw-spectra.png
+      figure_alt: "Wavenumber–frequency spectra of tropical precipitation for (a) the good-model average, (b) the poor-model average and (c) GPCP observations; the Kelvin-wave band is outlined in green"
+      figure_caption: "Fig. 5 of the paper: wavenumber–frequency spectra for the good-model average, the poor-model average and GPCP. Good models reproduce the observed Kelvin-wave peak; poor models barely show it."
       links:
         - label: DOI
           url: https://doi.org/10.1016/j.atmosres.2025.108214
@@ -138,6 +141,9 @@
         detection with fewer false alarms, and better captures monsoon rainfall and intense rain in a tropical
         cyclone.
       summary_zh: "构建融合残差结构与注意力机制的 RA-UNet，利用 Himawari-8 实时卫星图像对远海降水做 90 分钟临近预报，各项评分优于传统 UNet。"
+      figure: /assets/images/ra-unet-skill.png
+      figure_alt: "CSI, POD and FAR of UNet, Att-UNet and RA-UNet at 30, 60 and 90 minute lead times for rain thresholds of 0.1, 1 and 5 mm per hour"
+      figure_caption: "Fig. 6 of the paper: CSI, POD and FAR at 30–90 min lead times for 0.1, 1 and 5 mm h⁻¹. RA-UNet (red) scores highest on CSI and POD at every threshold and has the fewest false alarms for heavy rain."
       links:
         - label: DOI
           url: https://doi.org/10.3390/rs16162871
@@ -160,6 +166,9 @@
         and stability decide: a moister, less stable lower-to-middle troposphere favours deeper rain systems.
         (In Chinese with English abstract.)
       summary_zh: "利用 TRMM 降水特征数据聚类出 5 类热带海洋降水型，并通过湿静能与 CAPE 揭示大尺度动力、热力背景对降水类型的关键影响。"
+      figure: /assets/images/tropical-rain-regimes.png
+      figure_alt: "Map of five tropical oceanic precipitation regimes from TRMM, with scatter plots of convective and stratiform rain rate against storm height coloured by regime"
+      figure_caption: "Fig. 6 of the paper: (a) where the five rainfall regimes occur over the tropical oceans; (b) convective and (c) stratiform rain rate against storm height for each regime. Regime 5 (orange) is the heavy-rain warm-pool and ITCZ type."
       links:
         - label: DOI
           url: https://doi.org/10.6043/j.issn.0438-0479.202310026
