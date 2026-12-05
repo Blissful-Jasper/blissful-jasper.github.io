@@ -8,7 +8,7 @@ mathjax: true
   <header class="post-hero">
     {% assign primary_category = page.categories | first %}
     {% if primary_category %}
-    <p class="eyebrow">{{ primary_category }}</p>
+    <p class="eyebrow"><a href="{{ '/blog.html' | relative_url }}?section={{ primary_category | uri_escape }}">{{ primary_category }}</a></p>
     {% endif %}
     <h1>{{ page.title | escape }}</h1>
     <div class="post-meta">

@@ -1,45 +1,63 @@
 ---
 layout: page
 title: Blog
-subtitle: Research notes, technical workflows, and reading notes in meteorology and climate science.
+subtitle: Research notes, reading notes on tropical dynamics papers, and data-processing workflows.
 permalink: /blog.html
 ---
 
-<div class="filters" aria-label="Blog filters">
-  <input type="search" placeholder="Search title, summary, tags..." data-post-search>
-  <select data-post-category>
-    <option value="">All categories</option>
-    {% for category in site.categories %}
-    <option value="{{ category[0] }}">{{ category[0] }}</option>
-    {% endfor %}
-  </select>
+{% assign section_order = "文献阅读,学习笔记,数据处理与工具,研究记录" | split: "," %}
+
+<div class="blog-chips" role="group" aria-label="Filter by section">
+  <button type="button" class="chip is-active" data-post-chip="">All <span>{{ site.posts.size }}</span></button>
+  {% for name in section_order %}
+    {% assign group = site.categories[name] %}
+    {% if group %}
+    <button type="button" class="chip" data-post-chip="{{ name }}">{{ name }} <span>{{ group.size }}</span></button>
+    {% endif %}
+  {% endfor %}
+  {% assign other_count = 0 %}
+  {% for post in site.posts %}
+    {% assign first_cat = post.categories | first %}
+    {% unless section_order contains first_cat %}{% assign other_count = other_count | plus: 1 %}{% endunless %}
+  {% endfor %}
+  {% if other_count > 0 %}
+  <button type="button" class="chip" data-post-chip="__other">其他 <span>{{ other_count }}</span></button>
+  {% endif %}
 </div>
 
-<p class="muted">Showing <span data-post-count>{{ site.posts.size }}</span> posts. Use tags and categories to move between research notes, code workflows, and reading notes.</p>
+<div class="filters filters-single" aria-label="Blog search">
+  <input type="search" placeholder="搜索标题、摘要、标签… / Search title, summary, tags" data-post-search aria-label="Search posts">
+</div>
 
-<div class="post-list">
+<p class="muted blog-count">Showing <span data-post-count>{{ site.posts.size }}</span> posts.</p>
+
+<div class="post-list" data-post-list>
   {% for post in site.posts %}
+  {% assign first_cat = post.categories | first %}
   <article class="post-card"
            data-post-card
            data-title="{{ post.title | escape }}"
-           data-category="{{ post.categories | first | escape }}"
+           data-category="{% if section_order contains first_cat %}{{ first_cat | escape }}{% else %}__other{% endif %}"
            data-tags="{{ post.tags | join: ' ' | escape }}">
     <div class="card-meta">
-      {% assign words = post.content | strip_html | number_of_words %}
-      {% assign minutes = words | divided_by: 220 | plus: 1 %}
       <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%Y-%m-%d" }}</time>
-      <span>{{ minutes }} min read</span>
-      {% if post.categories %}<span>{{ post.categories | join: ' · ' }}</span>{% endif %}
+      {% if first_cat %}<span class="card-section">{{ first_cat }}</span>{% endif %}
     </div>
     <h2><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h2>
-    <p>{{ post.excerpt | strip_html | strip_newlines | truncate: 220 }}</p>
-    {% if post.tags %}
+    <p>{{ post.excerpt | strip_html | strip_newlines | truncate: 160 }}</p>
+    {% if post.tags and post.tags.size > 0 %}
     <div class="tag-list">
-      {% for tag in post.tags %}
+      {% for tag in post.tags limit: 5 %}
       <a class="tag" href="{{ '/tags.html' | relative_url }}#{{ tag | slugify }}">{{ tag }}</a>
       {% endfor %}
     </div>
     {% endif %}
   </article>
   {% endfor %}
+</div>
+
+<p class="empty-state" data-post-empty hidden>没有匹配的文章 / No posts match.</p>
+
+<div class="load-more">
+  <button type="button" class="button-secondary" data-post-more hidden>Show more</button>
 </div>
