@@ -45,8 +45,14 @@
 
   var search = document.querySelector("[data-post-search]");
   var category = document.querySelector("[data-post-category]");
+  var chips = Array.prototype.slice.call(document.querySelectorAll("[data-post-chip]"));
   var posts = Array.prototype.slice.call(document.querySelectorAll("[data-post-card]"));
   var count = document.querySelector("[data-post-count]");
+  var moreButton = document.querySelector("[data-post-more]");
+  var emptyState = document.querySelector("[data-post-empty]");
+  var PAGE = 20;
+  var limit = PAGE;
+  var activeChip = "";
 
   function normalize(value) {
     return (value || "").toString().toLowerCase();
@@ -54,9 +60,9 @@
 
   function filterPosts() {
     if (!posts.length) return;
-    var query = normalize(search && search.value);
-    var selected = normalize(category && category.value);
-    var visible = 0;
+    var query = normalize(search && search.value).trim();
+    var selected = normalize(category ? category.value : activeChip);
+    var matched = 0;
 
     posts.forEach(function (card) {
       var haystack = normalize(card.getAttribute("data-title") + " " + card.getAttribute("data-tags") + " " + card.textContent);
@@ -64,16 +70,85 @@
       var matchQuery = !query || haystack.indexOf(query) !== -1;
       var matchCategory = !selected || cardCategory === selected;
       var show = matchQuery && matchCategory;
-      card.hidden = !show;
-      if (show) visible += 1;
+      if (show) matched += 1;
+      card.hidden = !show || (moreButton ? matched > limit : false);
     });
 
-    if (count) count.textContent = visible;
+    if (count) count.textContent = matched;
+    if (moreButton) {
+      var remaining = matched - limit;
+      moreButton.hidden = remaining <= 0;
+      moreButton.textContent = "Show more (" + Math.max(remaining, 0) + ")";
+    }
+    if (emptyState) emptyState.hidden = matched !== 0;
   }
 
-  if (search) search.addEventListener("input", filterPosts);
-  if (category) category.addEventListener("change", filterPosts);
+  function resetAndFilter() {
+    limit = PAGE;
+    filterPosts();
+  }
+
+  chips.forEach(function (chip) {
+    chip.addEventListener("click", function () {
+      activeChip = chip.getAttribute("data-post-chip") || "";
+      chips.forEach(function (c) {
+        var on = c === chip;
+        c.classList.toggle("is-active", on);
+        c.setAttribute("aria-pressed", String(on));
+      });
+      resetAndFilter();
+    });
+  });
+
+  if (moreButton) {
+    moreButton.addEventListener("click", function () {
+      limit += PAGE;
+      filterPosts();
+    });
+  }
+
+  if (search) search.addEventListener("input", resetAndFilter);
+  if (category) category.addEventListener("change", resetAndFilter);
+
+  // Deep links such as blog.html?section=文献阅读 or ?q=kelvin
+  try {
+    var params = new URLSearchParams(window.location.search);
+    var section = params.get("section");
+    if (section) {
+      chips.forEach(function (c) { if (c.getAttribute("data-post-chip") === section) c.click(); });
+    }
+    if (params.get("q") && search) search.value = params.get("q");
+  } catch (e) {}
+
   filterPosts();
+
+  // Long formulas: let display and over-wide inline math scroll sideways on
+  // narrow screens instead of stretching the page.
+  function fitMath() {
+    var nodes = document.querySelectorAll(".prose mjx-container");
+    Array.prototype.forEach.call(nodes, function (node) {
+      if (node.getAttribute("display") === "true") return;
+      var column = node.closest(".prose");
+      if (!column) return;
+      node.classList.remove("math-wide");
+      if (node.getBoundingClientRect().width > column.clientWidth) node.classList.add("math-wide");
+    });
+  }
+  if (document.querySelector(".prose")) {
+    var waitMath = function (tries) {
+      if (window.MathJax && MathJax.startup && MathJax.startup.promise) {
+        MathJax.startup.promise.then(fitMath);
+      } else if (tries > 0) {
+        setTimeout(function () { waitMath(tries - 1); }, 300);
+      }
+    };
+    waitMath(40);
+    var resizeTimer;
+    window.addEventListener("resize", function () {
+      clearTimeout(resizeTimer);
+      resizeTimer = setTimeout(fitMath, 200);
+    });
+  }
 
   var toc = document.querySelector("[data-toc]");
   var tocContent = document.querySelector("[data-toc-content]");

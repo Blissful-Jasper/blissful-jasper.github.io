@@ -2,10 +2,13 @@
   <meta charset="utf-8">
   <meta http-equiv="X-UA-Compatible" content="IE=edge">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  {%- if page.layout == "post" %}
+  <meta name="referrer" content="no-referrer">
+  {%- endif %}
   <script>try{var t=localStorage.getItem("theme");if(t)document.documentElement.setAttribute("data-theme",t);}catch(e){}</script>
   {%- seo -%}
   {%- feed_meta -%}
-  <link rel="stylesheet" href="{{ '/assets/site.css?v=20261128-ocean' | relative_url }}">
+  <link rel="stylesheet" href="{{ '/assets/site.css?v=20261205-notes' | relative_url }}">
   {% if page.mathjax or layout.mathjax or site.mathjax.enable %}
   <script>
     window.MathJax = {
