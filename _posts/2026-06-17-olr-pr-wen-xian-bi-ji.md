@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "OLR&PR"
+title: "OLR&PR ｜ 文献笔记"
 date: 2026-06-17
 categories: [学习笔记]
 tags: ["赤道波动", "降水", "对流", "云与辐射"]
