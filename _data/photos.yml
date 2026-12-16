@@ -202,7 +202,7 @@
       place: Elbe ferry, Hamburg, Germany
       date: 2026-04-06
     - image: /assets/photos/f5.jpg
-      caption: Late dinner at a Chinese restaurant
+      caption: Late dinner at an Asian restaurant
       place: Hamburg, Germany
       date: 2026-05-02
     - image: /assets/photos/f6.jpg
@@ -222,13 +222,29 @@
   title: At the institute
   when: December 2026
   occasion: work
-  note: Group photos at the Max Planck Institute for Meteorology.
+  note: Group photos and portraits with colleagues at the Max Planck Institute for Meteorology.
   photos:
+    - image: /assets/photos/m3.jpg
+      caption: Group photo in front of the institute, first day
+      place: Max Planck Institute for Meteorology, Hamburg, Germany
+      date: 2026-12-01
     - image: /assets/photos/m1.jpg
-      caption: Group photo outside the institute
+      caption: The retake the next day, with everyone there
       place: Max Planck Institute for Meteorology, Hamburg, Germany
       date: 2026-12-02
     - image: /assets/photos/m2.jpg
       caption: Group photo by the globe in the atrium
       place: Max Planck Institute for Meteorology, Hamburg, Germany
       date: 2026-12-02
+    - image: /assets/photos/m4.jpg
+      caption: With a colleague in the office
+      place: Max Planck Institute for Meteorology, Hamburg, Germany
+      date: 2026-12-04
+    - image: /assets/photos/m5.jpg
+      caption: With a colleague in the office
+      place: Max Planck Institute for Meteorology, Hamburg, Germany
+      date: 2026-12-04
+    - image: /assets/photos/m6.jpg
+      caption: With a colleague in the office
+      place: Max Planck Institute for Meteorology, Hamburg, Germany
+      date: 2026-12-04
