@@ -1,0 +1,234 @@
+# Photography page data. Images live in /assets/photos/ (resized to 1600px, metadata and GPS stripped).
+# occasion: travel | conference | everyday | friends | work
+- id: paris
+  title: Paris
+  when: December 2025
+  occasion: travel
+  note: A Christmas-week trip to Paris.
+  photos:
+    - image: /assets/photos/p1.jpg
+      caption: The Eiffel Tower in morning fog, between Haussmann buildings
+      place: Avenue Rapp, Paris, France
+      date: 2025-12-20
+    - image: /assets/photos/p2.jpg
+      caption: Looking up under the Arc de Triomphe
+      place: Arc de Triomphe, Paris, France
+      date: 2025-12-20
+    - image: /assets/photos/p3.jpg
+      caption: Christmas lights on the Champs-Élysées
+      place: Champs-Élysées, Paris, France
+      date: 2025-12-20
+    - image: /assets/photos/p4.jpg
+      caption: The golden dome framed by an arcade
+      place: Les Invalides, Paris, France
+      date: 2025-12-21
+    - image: /assets/photos/p5.jpg
+      caption: Blue hour over the Tuileries, with the Eiffel Tower on the horizon
+      place: Jardin des Tuileries, Paris, France
+      date: 2025-12-22
+    - image: /assets/photos/p6.jpg
+      caption: The Louvre pyramid as the street lamps come on
+      place: Cour Napoléon, Louvre, Paris, France
+      date: 2025-12-22
+    - image: /assets/photos/p7.jpg
+      caption: The Eiffel Tower lit up at night
+      place: Champ de Mars, Paris, France
+      date: 2025-12-22
+    - image: /assets/photos/p8.jpg
+      caption: Notre-Dame from the Seine embankment at night
+      place: Île de la Cité, Paris, France
+      date: 2025-12-22
+
+- id: vienna
+  title: Vienna
+  when: May 2026
+  occasion: conference
+  note: Walks around the city during the EGU General Assembly 2026.
+  photos:
+    - image: /assets/photos/w1.jpg
+      caption: St. Stephen's Cathedral and its tiled roof in evening sun
+      place: Stephansplatz, Vienna, Austria
+      date: 2026-05-03
+    - image: /assets/photos/w2.jpg
+      caption: The Neue Burg at blue hour
+      place: Heldenplatz, Hofburg, Vienna, Austria
+      date: 2026-05-06
+    - image: /assets/photos/w3.jpg
+      caption: With colleagues at the poster session
+      place: Austria Center Vienna, Austria
+      date: 2026-05-07
+
+- id: italy
+  title: Rome, Florence, Pisa and Venice
+  when: May 2026
+  occasion: travel
+  note: From Rome north to Florence and Pisa, ending in Venice.
+  photos:
+    - image: /assets/photos/i1.jpg
+      caption: St. Peter's Basilica under a clear sky
+      place: St. Peter's Square, Vatican City
+      date: 2026-05-20
+    - image: /assets/photos/i2.jpg
+      caption: Ponte Sant'Angelo over the Tiber, St. Peter's dome behind
+      place: Tiber, Rome, Italy
+      date: 2026-05-20
+    - image: /assets/photos/i3.jpg
+      caption: Me in front of Castel Sant'Angelo
+      place: Ponte Sant'Angelo, Rome, Italy
+      date: 2026-05-20
+    - image: /assets/photos/i4.jpg
+      caption: Daylight through the oculus
+      place: Pantheon, Rome, Italy
+      date: 2026-05-20
+    - image: /assets/photos/i5.jpg
+      caption: Inside the Colosseum, down to the hypogeum
+      place: Colosseum, Rome, Italy
+      date: 2026-05-21
+    - image: /assets/photos/i7.jpg
+      caption: Michelangelo's David under the gallery dome
+      place: Galleria dell'Accademia, Florence, Italy
+      date: 2026-05-23
+    - image: /assets/photos/i8.jpg
+      caption: Florence's rooftops and the Duomo in the evening light
+      place: Florence, Italy
+      date: 2026-05-24
+    - image: /assets/photos/i9.jpg
+      caption: The Leaning Tower
+      place: Piazza dei Miracoli, Pisa, Italy
+      date: 2026-05-24
+    - image: /assets/photos/v1.jpg
+      caption: Morning traffic on the Grand Canal
+      place: Grand Canal near Ponte degli Scalzi, Venice, Italy
+      date: 2026-05-26
+    - image: /assets/photos/v2.jpg
+      caption: The Campanile of St. Mark's
+      place: Piazza San Marco, Venice, Italy
+      date: 2026-05-26
+    - image: /assets/photos/v3.jpg
+      caption: The Grand Canal toward Santa Maria della Salute
+      place: Ponte dell'Accademia, Venice, Italy
+      date: 2026-05-26
+
+- id: switzerland
+  title: Switzerland
+  when: August 2026
+  occasion: travel
+  note: From Lucerne over the Brünig Pass to Brienz, the Jungfraujoch and Grindelwald.
+  photos:
+    - image: /assets/photos/c1.jpg
+      caption: A double rainbow over the lake just after the rain
+      place: Lakefront, Lucerne, Switzerland
+      date: 2026-08-28
+    - image: /assets/photos/c2.jpg
+      caption: Turquoise water below the mountains
+      place: Lake Brienz, Switzerland
+      date: 2026-08-29
+    - image: /assets/photos/c5.jpg
+      caption: Me on the ridge above Lake Brienz
+      place: Above Lake Brienz, Switzerland
+      date: 2026-08-29
+    - image: /assets/photos/c3.jpg
+      caption: The Aletsch Glacier curving between two ridges
+      place: Jungfraujoch, Switzerland
+      date: 2026-08-30
+    - image: /assets/photos/c4.jpg
+      caption: Mountain path, grass slopes and glacier under low cloud
+      place: Grindelwald, Switzerland
+      date: 2026-08-30
+    - image: /assets/photos/c8.jpg
+      caption: Thumbs up in the valley at the end of the trip
+      place: Grindelwald, Switzerland
+      date: 2026-08-30
+
+- id: hamburg
+  title: Hamburg, day to day
+  when: 2025–2026
+  occasion: everyday
+  note: Sunsets, an aurora and spring in the city where I am based.
+  photos:
+    - image: /assets/photos/h1.jpg
+      caption: Sunset over the container cranes
+      place: St. Pauli Landungsbrücken, Hamburg, Germany
+      date: 2025-11-22
+    - image: /assets/photos/h2.jpg
+      caption: The Elbphilharmonie catching the last light
+      place: St. Pauli Landungsbrücken, Hamburg, Germany
+      date: 2025-11-22
+    - image: /assets/photos/h3.jpg
+      caption: Harbour silhouettes after sunset
+      place: St. Pauli Landungsbrücken, Hamburg, Germany
+      date: 2025-11-22
+    - image: /assets/photos/h4.jpg
+      caption: Aurora over the city, seen from home
+      place: Hamburg, Germany
+      date: 2026-01-19
+    - image: /assets/photos/h8.jpg
+      caption: Me on the rooftop at sunset, with the Heinrich-Hertz-Turm behind
+      place: Geomatikum rooftop, Universität Hamburg, Germany
+      date: 2026-03-04
+    - image: /assets/photos/h5.jpg
+      caption: Sunset on the Elbe
+      place: Elbphilharmonie Plaza, Hamburg, Germany
+      date: 2026-03-18
+    - image: /assets/photos/h6.jpg
+      caption: Cherry blossom against a spring sky
+      place: Loki-Schmidt-Garten, Hamburg, Germany
+      date: 2026-04-04
+    - image: /assets/photos/h7.jpg
+      caption: Summer sunset over the harbour
+      place: Elbphilharmonie Plaza, Hamburg, Germany
+      date: 2026-07-14
+
+- id: friends
+  title: Meals and outings with friends
+  when: 2025–2026
+  occasion: friends
+  note: Lunches, dinners and days out in Hamburg.
+  photos:
+    - image: /assets/photos/f1.jpg
+      caption: Lunch with a big table of friends
+      place: Near Universität Hamburg, Germany
+      date: 2025-11-21
+    - image: /assets/photos/f2.jpg
+      caption: A home-made hotpot spread at a friend's place
+      place: Hamburg, Germany
+      date: 2025-12-27
+    - image: /assets/photos/f3.jpg
+      caption: A night out together
+      place: Eimsbüttel, Hamburg, Germany
+      date: 2026-02-19
+    - image: /assets/photos/f4.jpg
+      caption: On the Elbe ferry, heading back from Blankenese on Easter Monday
+      place: Elbe ferry, Hamburg, Germany
+      date: 2026-04-06
+    - image: /assets/photos/f5.jpg
+      caption: Late dinner at a Chinese restaurant
+      place: Hamburg, Germany
+      date: 2026-05-02
+    - image: /assets/photos/f6.jpg
+      caption: Dumplings for dinner
+      place: Mauzi Dumpling, St. Georg, Hamburg, Germany
+      date: 2026-06-08
+    - image: /assets/photos/f7.jpg
+      caption: Hotpot dinner
+      place: HafenCity, Hamburg, Germany
+      date: 2026-07-14
+    - image: /assets/photos/f8.jpg
+      caption: Noodles and a big table of friends
+      place: Hamburg, Germany
+      date: 2026-08-04
+
+- id: institute
+  title: At the institute
+  when: December 2026
+  occasion: work
+  note: Group photos at the Max Planck Institute for Meteorology.
+  photos:
+    - image: /assets/photos/m1.jpg
+      caption: Group photo outside the institute
+      place: Max Planck Institute for Meteorology, Hamburg, Germany
+      date: 2026-12-02
+    - image: /assets/photos/m2.jpg
+      caption: Group photo by the globe in the atrium
+      place: Max Planck Institute for Meteorology, Hamburg, Germany
+      date: 2026-12-02

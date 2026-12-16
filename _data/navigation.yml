@@ -8,9 +8,7 @@
   url: /projects.html
 - name: Blog
   url: /blog.html
-- name: Notes
-  url: /notes.html
-- name: Links
-  url: /links.html
+- name: Photography
+  url: /photography.html
 - name: CV
   url: /cv.html

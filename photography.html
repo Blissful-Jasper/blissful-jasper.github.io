@@ -1,0 +1,37 @@
+---
+layout: page
+title: Photography
+subtitle: Landscapes and people from trips, conferences and everyday life.
+permalink: /photography.html
+---
+
+{% assign labels = "travel:Travel|conference:Conference trip|everyday:Everyday|friends:With friends|work:Work" | split: "|" %}
+<nav class="photo-index" aria-label="Photo sets">
+  {% for set in site.data.photos %}<a href="#{{ set.id }}">{{ set.title }}</a>{% endfor %}
+</nav>
+
+{% for set in site.data.photos %}
+<section class="page-section photo-set" id="{{ set.id }}">
+  <header class="photo-set-head">
+    <h2 class="archive-year">{{ set.title }}</h2>
+    <p class="photo-set-meta">
+      {% for l in labels %}{% assign kv = l | split: ":" %}{% if kv[0] == set.occasion %}<span class="photo-tag photo-tag--{{ set.occasion }}">{{ kv[1] }}</span>{% endif %}{% endfor %}
+      <span>{{ set.when }}</span>
+    </p>
+    {% if set.note %}<p class="muted">{{ set.note }}</p>{% endif %}
+  </header>
+  <div class="photo-grid">
+    {% for photo in set.photos %}
+    <figure class="photo-card">
+      <a href="{{ photo.image | relative_url }}" target="_blank" rel="noopener">
+        <img src="{{ photo.image | relative_url }}" alt="{{ photo.caption | escape }}" loading="lazy" decoding="async">
+      </a>
+      <figcaption>
+        <span class="photo-caption">{{ photo.caption }}</span>
+        <span class="photo-meta">{{ photo.place }} · <time datetime="{{ photo.date }}">{{ photo.date | date: "%Y-%m-%d" }}</time>{% if photo.occasion %} · {{ photo.occasion }}{% endif %}</span>
+      </figcaption>
+    </figure>
+    {% endfor %}
+  </div>
+</section>
+{% endfor %}

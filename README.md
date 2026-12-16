@@ -4,7 +4,7 @@ This repository contains the source code for my personal academic website:
 
 <https://blissful-jasper.github.io>
 
-The site is built with Jekyll and deployed with GitHub Pages. It is designed as a clean, maintainable academic homepage for research notes, publications, projects, blog posts, curated links, and contact information.
+The site is built with Jekyll and deployed with GitHub Pages. It is designed as a clean, maintainable academic homepage for research notes, publications, projects, blog posts, photography, and contact information.
 
 ## About
 
@@ -19,14 +19,13 @@ Xianpu Ji is a PhD student in the Department of Ocean Science at Hohai Universit
 
 ## Site Sections
 
-- Home: profile, research interests, recent publications, projects, posts, and research links
+- Home: profile, research interests, recent publications, projects, and posts
 - Research: research directions and scientific context
 - Publications: peer-reviewed publications maintained in `_data/publications.yml`
 - Projects: selected ongoing and completed research projects
 - Blog: technical notes and research writing from `_posts`
 - Archive, Categories, Tags: blog navigation pages
-- Links: curated research resources and academic links
-- Notes: lightweight notes and navigation to useful resources
+- Photography: landscape and people photos from travel and everyday life
 - CV: academic profile and CV entry point
 - About, Contact, Gallery, Journals, Maps: supporting personal and research pages
 
@@ -70,9 +69,8 @@ To verify the site without starting a server:
 ├── _config.yml
 ├── _data/
 │   ├── contact.yml
-│   ├── gallery.yml
 │   ├── journals.yml
-│   ├── links.yml
+│   ├── photos.yml
 │   ├── maps.yml
 │   ├── navigation.yml
 │   ├── projects.yml
@@ -96,7 +94,7 @@ To verify the site without starting a server:
 ├── publications.html
 ├── research.html
 ├── projects.html
-├── links.html
+├── photography.html
 └── README.md
 ```
 
