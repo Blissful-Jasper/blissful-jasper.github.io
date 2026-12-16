@@ -28,7 +28,7 @@ permalink: /photography.html
       </a>
       <figcaption>
         <span class="photo-caption">{{ photo.caption }}</span>
-        <span class="photo-meta">{{ photo.place }} · <time datetime="{{ photo.date }}">{{ photo.date | date: "%Y-%m-%d" }}</time>{% if photo.occasion %} · {{ photo.occasion }}{% endif %}</span>
+        <span class="photo-meta">{{ photo.place }} · <time datetime="{{ photo.date }}">{% assign d = photo.date | append: "" %}{% if d.size == 7 %}{{ d }}{% else %}{{ photo.date | date: "%Y-%m-%d" }}{% endif %}</time>{% if photo.occasion %} · {{ photo.occasion }}{% endif %}</span>
       </figcaption>
     </figure>
     {% endfor %}

@@ -178,6 +178,30 @@
       caption: Summer sunset over the harbour
       place: Elbphilharmonie Plaza, Hamburg, Germany
       date: 2026-07-14
+    - image: /assets/photos/h11.jpg
+      caption: Sunset clouds over the bus station
+      place: Barmbek, Hamburg, Germany
+      date: 2026-09-14
+    - image: /assets/photos/h10.jpg
+      caption: The green-roofed St. Pauli bunker in evening light
+      place: Feldstraße, St. Pauli, Hamburg, Germany
+      date: 2026-09-25
+    - image: /assets/photos/h12.jpg
+      caption: Pink contrails at dusk
+      place: Rotherbaum, Hamburg, Germany
+      date: 2026-10-19
+    - image: /assets/photos/h13.jpg
+      caption: A November sunset on the way home
+      place: Barmbek, Hamburg, Germany
+      date: 2026-11-14
+    - image: /assets/photos/h14.jpg
+      caption: The U-Bahn pulling in under a pink sky
+      place: Barmbek, Hamburg, Germany
+      date: 2026-11-14
+    - image: /assets/photos/h15.jpg
+      caption: The winter ice rink lit up at night
+      place: Planten un Blomen, Hamburg, Germany
+      date: 2026-12-11
 
 - id: friends
   title: Meals and outings with friends
@@ -217,13 +241,49 @@
       caption: Noodles and a big table of friends
       place: Hamburg, Germany
       date: 2026-08-04
+    - image: /assets/photos/f9.jpg
+      caption: Night-out selfie with friends
+      place: St. Pauli, Hamburg, Germany
+      date: 2026-09-25
+    - image: /assets/photos/f10.jpg
+      caption: Hand-pulled noodles with friends
+      place: Hamburg, Germany
+      date: 2026-10-16
+    - image: /assets/photos/f11.jpg
+      caption: Mulled wine at the Christmas market
+      place: Hamburg, Germany
+      date: 2026-12-04
+    - image: /assets/photos/f12.jpg
+      caption: Out with friends on a December evening
+      place: Hamburg, Germany
+      date: 2026-12-06
+    - image: /assets/photos/f13.jpg
+      caption: Noodle dinner with friends
+      place: Hamburg, Germany
+      date: 2026-12-06
+    - image: /assets/photos/f14.jpg
+      caption: A big group at the Christmas market
+      place: Hamburg, Germany
+      date: 2026-12-07
+    - image: /assets/photos/f15.jpg
+      caption: Dinner with a long table of friends
+      place: Hamburg, Germany
+      date: 2026-12-11
 
 - id: institute
   title: At the institute
-  when: December 2026
+  when: September–December 2026
   occasion: work
   note: Group photos and portraits with colleagues at the Max Planck Institute for Meteorology.
   photos:
+    - image: /assets/photos/m7.jpg
+      caption: With a colleague at the institute
+      place: Max Planck Institute for Meteorology, Hamburg, Germany
+      date: 2026-09-28
+    - image: /assets/photos/m8.jpg
+      caption: With colleagues in the office
+      place: Max Planck Institute for Meteorology, Hamburg, Germany
+      date: 2026-11-05
     - image: /assets/photos/m3.jpg
       caption: Group photo in front of the institute, first day
       place: Max Planck Institute for Meteorology, Hamburg, Germany
@@ -248,3 +308,158 @@
       caption: With a colleague in the office
       place: Max Planck Institute for Meteorology, Hamburg, Germany
       date: 2026-12-04
+
+- id: sea
+  title: At sea in the South China Sea
+  when: May 2025
+  occasion: work
+  note: A research cruise aboard the Sun Yat-sen University vessel <em>Zhong Shan Da Xue Ji Di</em>.
+  photos:
+    - image: /assets/photos/s1.jpg
+      caption: Group photo on the quay before setting sail
+      place: South China Sea cruise, China
+      date: 2025-05
+    - image: /assets/photos/s2.jpg
+      caption: Everyone squeezed into the cabin
+      place: Aboard the research vessel, South China Sea
+      date: 2025-05
+    - image: /assets/photos/s3.jpg
+      caption: The ship's wake
+      place: South China Sea, off Hainan
+      date: 2025-05-28
+    - image: /assets/photos/s4.jpg
+      caption: Trade-wind clouds over open water
+      place: South China Sea, off Hainan
+      date: 2025-05-28
+    - image: /assets/photos/s5.jpg
+      caption: Sun glitter under a mackerel sky
+      place: South China Sea
+      date: 2025-05-29
+    - image: /assets/photos/s6.jpg
+      caption: A breaking wave
+      place: South China Sea
+      date: 2025-05
+    - image: /assets/photos/s7.jpg
+      caption: Sunset on the horizon
+      place: South China Sea
+      date: 2025-05
+
+- id: china
+  title: Around China
+  when: 2023–2025
+  occasion: travel
+  note: Qingdao, Nanjing, Dalian, Chengdu and Guangzhou.
+  photos:
+    - image: /assets/photos/n1.jpg
+      caption: St. Michael's Cathedral
+      place: Qingdao, China
+      date: 2023-10-21
+    - image: /assets/photos/n2.jpg
+      caption: Plane trees turning gold on campus
+      place: Hohai University, Nanjing, China
+      date: 2023-11-24
+    - image: /assets/photos/n3.jpg
+      caption: A rocky islet off the beach
+      place: Dalian, China
+      date: 2024-10-20
+    - image: /assets/photos/n6.jpg
+      caption: Red maples in early December
+      place: Qixia Mountain, Nanjing, China
+      date: 2024-12-07
+    - image: /assets/photos/n4.jpg
+      caption: Maples at their reddest
+      place: Qixia Mountain, Nanjing, China
+      date: 2024-12-07
+    - image: /assets/photos/n5.jpg
+      caption: The maple-lined path
+      place: Qixia Mountain, Nanjing, China
+      date: 2024-12-07
+    - image: /assets/photos/n8.jpg
+      caption: A giant panda among the bamboo
+      place: Chengdu Research Base of Giant Panda Breeding, China
+      date: 2025-02-05
+    - image: /assets/photos/n9.jpg
+      caption: A red panda
+      place: Chengdu Research Base of Giant Panda Breeding, China
+      date: 2025-02
+    - image: /assets/photos/n7.jpg
+      caption: Old factory buildings turned arts district
+      place: Dongjiao Memory, Chengdu, China
+      date: 2025-02-06
+    - image: /assets/photos/n10.jpg
+      caption: Wisteria in full bloom
+      place: Nanjing, China
+      date: 2025-04-04
+    - image: /assets/photos/n11.jpg
+      caption: Spring blossom by the lake
+      place: Nanjing, China
+      date: 2025-04-04
+    - image: /assets/photos/n12.jpg
+      caption: Zifeng Tower across Xuanwu Lake
+      place: Xuanwu Lake, Nanjing, China
+      date: 2025-04-04
+    - image: /assets/photos/n13.jpg
+      caption: Xuanwu Lake at night
+      place: Xuanwu Lake, Nanjing, China
+      date: 2025-05-16
+    - image: /assets/photos/n14.jpg
+      caption: Canton Tower reflected in a pond
+      place: Zhujiang New Town, Guangzhou, China
+      date: 2025-05-30
+
+- id: friends-china
+  title: With friends in China
+  when: 2024–2025
+  occasion: friends
+  note: Meals and trips with friends back home.
+  photos:
+    - image: /assets/photos/g2.jpg
+      caption: Hotpot dinner with friends
+      place: Nanjing, China
+      date: 2024-12-07
+    - image: /assets/photos/g1.jpg
+      caption: An evening out in Chengdu
+      place: Chengdu, China
+      date: 2025-02-06
+    - image: /assets/photos/g3.jpg
+      caption: Lunch with a friend
+      place: Nanjing, China
+      date: 2025-03-01
+    - image: /assets/photos/g4.jpg
+      caption: Dinner with a big group
+      place: China
+      date: 2025-05-01
+
+- id: singapore
+  title: AOGS 2023, Singapore
+  when: August 2023
+  occasion: conference
+  note: The 20th Annual Meeting of the Asia Oceania Geosciences Society.
+  photos:
+    - image: /assets/photos/a1.jpg
+      caption: Group photo at AOGS 2023
+      place: Suntec Singapore Convention Centre, Singapore
+      date: 2023-08-02
+    - image: /assets/photos/a2.jpg
+      caption: Giving my talk
+      place: Suntec Singapore Convention Centre, Singapore
+      date: 2023-08-04
+    - image: /assets/photos/a3.jpg
+      caption: The Rain Vortex at Jewel
+      place: Jewel Changi Airport, Singapore
+      date: 2023-08-05
+
+- id: usa
+  title: United States
+  when: Summer 2019
+  occasion: travel
+  note: A summer in the US.
+  photos:
+    - image: /assets/photos/u1.jpg
+      caption: The Gateway Arch
+      place: St. Louis, Missouri, USA
+      date: 2019-07-23
+    - image: /assets/photos/u2.jpg
+      caption: The Statue of Liberty
+      place: New York, USA
+      date: 2019-08-13
