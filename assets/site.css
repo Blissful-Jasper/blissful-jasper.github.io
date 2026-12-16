@@ -944,7 +944,7 @@ a.tag:hover { color: var(--primary); text-decoration: none; }
 .photo-set-head .archive-year { margin-bottom: 0.25rem; }
 .photo-set-meta { display: flex; gap: 0.6rem; align-items: center; margin: 0 0 0.4rem; color: var(--muted); font-size: 0.9rem; }
 .photo-tag { padding: 0.1rem 0.55rem; border-radius: 999px; font-size: 0.8rem; background: var(--primary-soft); color: var(--primary-dark); }
-.photo-tag--friends, .photo-tag--everyday { background: rgba(224, 122, 79, 0.14); color: #a24d27; }
+.photo-tag--friends, .photo-tag--everyday, .photo-tag--work { background: rgba(224, 122, 79, 0.14); color: #a24d27; }
 [data-theme="dark"] .photo-tag { color: var(--heading); }
 .photo-grid { columns: 3 240px; column-gap: 1rem; margin-top: 1rem; }
 .photo-card {

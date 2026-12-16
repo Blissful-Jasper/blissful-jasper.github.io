@@ -5,7 +5,7 @@ subtitle: Landscapes and people from trips, conferences and everyday life.
 permalink: /photography.html
 ---
 
-{% assign labels = "travel:Travel|conference:Conference trip|everyday:Everyday|friends:With friends" | split: "|" %}
+{% assign labels = "travel:Travel|conference:Conference trip|everyday:Everyday|friends:With friends|work:Work" | split: "|" %}
 <nav class="photo-index" aria-label="Photo sets">
   {% for set in site.data.photos %}<a href="#{{ set.id }}">{{ set.title }}</a>{% endfor %}
 </nav>

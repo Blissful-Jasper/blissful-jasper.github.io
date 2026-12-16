@@ -1,5 +1,5 @@
 # Photography page data. Images live in /assets/photos/ (resized to 1600px, metadata and GPS stripped).
-# occasion: travel | conference | everyday | friends
+# occasion: travel | conference | everyday | friends | work
 - id: paris
   title: Paris
   when: December 2025
@@ -53,6 +53,10 @@
       caption: The Neue Burg at blue hour
       place: Heldenplatz, Hofburg, Vienna, Austria
       date: 2026-05-06
+    - image: /assets/photos/w3.jpg
+      caption: With colleagues at the poster session
+      place: Austria Center Vienna, Austria
+      date: 2026-05-07
 
 - id: italy
   title: Rome, Florence, Pisa and Venice
@@ -67,6 +71,10 @@
     - image: /assets/photos/i2.jpg
       caption: Ponte Sant'Angelo over the Tiber, St. Peter's dome behind
       place: Tiber, Rome, Italy
+      date: 2026-05-20
+    - image: /assets/photos/i3.jpg
+      caption: Me in front of Castel Sant'Angelo
+      place: Ponte Sant'Angelo, Rome, Italy
       date: 2026-05-20
     - image: /assets/photos/i4.jpg
       caption: Daylight through the oculus
@@ -115,12 +123,20 @@
       caption: Turquoise water below the mountains
       place: Lake Brienz, Switzerland
       date: 2026-08-29
+    - image: /assets/photos/c5.jpg
+      caption: Me on the ridge above Lake Brienz
+      place: Above Lake Brienz, Switzerland
+      date: 2026-08-29
     - image: /assets/photos/c3.jpg
       caption: The Aletsch Glacier curving between two ridges
       place: Jungfraujoch, Switzerland
       date: 2026-08-30
     - image: /assets/photos/c4.jpg
       caption: Mountain path, grass slopes and glacier under low cloud
+      place: Grindelwald, Switzerland
+      date: 2026-08-30
+    - image: /assets/photos/c8.jpg
+      caption: Thumbs up in the valley at the end of the trip
       place: Grindelwald, Switzerland
       date: 2026-08-30
 
@@ -146,10 +162,18 @@
       caption: Aurora over the city, seen from home
       place: Hamburg, Germany
       date: 2026-01-19
+    - image: /assets/photos/h8.jpg
+      caption: Me on the rooftop at sunset, with the Heinrich-Hertz-Turm behind
+      place: Geomatikum rooftop, Universität Hamburg, Germany
+      date: 2026-03-04
     - image: /assets/photos/h5.jpg
       caption: Sunset on the Elbe
       place: Elbphilharmonie Plaza, Hamburg, Germany
       date: 2026-03-18
+    - image: /assets/photos/h9.jpg
+      caption: On the Elbe beach on Easter Monday
+      place: Elbstrand, Blankenese, Hamburg, Germany
+      date: 2026-04-06
     - image: /assets/photos/h6.jpg
       caption: Cherry blossom against a spring sky
       place: Loki-Schmidt-Garten, Hamburg, Germany
@@ -158,3 +182,57 @@
       caption: Summer sunset over the harbour
       place: Elbphilharmonie Plaza, Hamburg, Germany
       date: 2026-07-14
+
+- id: friends
+  title: Meals and outings with friends
+  when: 2025–2026
+  occasion: friends
+  note: Lunches, dinners and days out in Hamburg.
+  photos:
+    - image: /assets/photos/f1.jpg
+      caption: Lunch with a big table of friends
+      place: Near Universität Hamburg, Germany
+      date: 2025-11-21
+    - image: /assets/photos/f2.jpg
+      caption: A home-made hotpot spread at a friend's place
+      place: Hamburg, Germany
+      date: 2025-12-27
+    - image: /assets/photos/f3.jpg
+      caption: A night out together
+      place: Eimsbüttel, Hamburg, Germany
+      date: 2026-02-19
+    - image: /assets/photos/f4.jpg
+      caption: On the Elbe ferry, heading back from Blankenese on Easter Monday
+      place: Elbe ferry, Hamburg, Germany
+      date: 2026-04-06
+    - image: /assets/photos/f5.jpg
+      caption: Late dinner at a Chinese restaurant
+      place: Hamburg, Germany
+      date: 2026-05-02
+    - image: /assets/photos/f6.jpg
+      caption: Dumplings for dinner
+      place: Mauzi Dumpling, St. Georg, Hamburg, Germany
+      date: 2026-06-08
+    - image: /assets/photos/f7.jpg
+      caption: Hotpot dinner
+      place: HafenCity, Hamburg, Germany
+      date: 2026-07-14
+    - image: /assets/photos/f8.jpg
+      caption: Noodles and a big table of friends
+      place: Hamburg, Germany
+      date: 2026-08-04
+
+- id: institute
+  title: At the institute
+  when: December 2026
+  occasion: work
+  note: Group photos at the Max Planck Institute for Meteorology.
+  photos:
+    - image: /assets/photos/m1.jpg
+      caption: Group photo outside the institute
+      place: Max Planck Institute for Meteorology, Hamburg, Germany
+      date: 2026-12-02
+    - image: /assets/photos/m2.jpg
+      caption: Group photo by the globe in the atrium
+      place: Max Planck Institute for Meteorology, Hamburg, Germany
+      date: 2026-12-02
